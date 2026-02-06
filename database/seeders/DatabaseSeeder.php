@@ -37,15 +37,7 @@ class DatabaseSeeder extends Seeder
             ]
         );
 
-        \App\Models\User::updateOrCreate(
-            ['email' => 'nathaniel@gmail.com'],
-            [
-                'name' => 'Nathaniel Amistoso',
-                'username' => 'nathaniel',
-                'password' => \Illuminate\Support\Facades\Hash::make('password123'),
-                'role' => 'customer',
-            ]
-        );
+       
 
         $this->call([
             VehicleSeeder::class,
